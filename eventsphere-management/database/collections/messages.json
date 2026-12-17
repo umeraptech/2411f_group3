@@ -1,0 +1,36 @@
+[
+  {
+    "senderId": "0af743fada031cd7222106b0",
+    "senderName": "Elena Rostova",
+    "senderRole": "exhibitor",
+    "recipientId": "8ff085229e1b019b61a6c8a0",
+    "recipientName": "Marcus Thorne",
+    "recipientRole": "organizer",
+    "expoId": "937444677df173539f27428d",
+    "subject": "Freight Dock Arrival Slot for Booth A-101",
+    "body": "Hello Marcus, could we confirm our heavy-crate forklift arrival window on March 13 between 10:00 and 12:00?",
+    "type": "inquiry",
+    "requestedDate": null,
+    "read": false,
+    "_id": "6b343694296222594175f8ce",
+    "createdAt": "2026-12-14T09:55:16.594Z",
+    "updatedAt": "2026-12-14T09:55:16.594Z"
+  },
+  {
+    "senderId": "669920e7d5e35dcc15f2184f",
+    "senderName": "Amina Patel",
+    "senderRole": "attendee",
+    "recipientId": "0af743fada031cd7222106b0",
+    "recipientName": "Elena Rostova",
+    "recipientRole": "exhibitor",
+    "expoId": "937444677df173539f27428d",
+    "subject": "Private Cobot Demo Appointment Request",
+    "body": "Hi Elena, our warehouse automation team would like to schedule a 20-minute walkthrough at Booth A-101 on Day 1.",
+    "type": "appointment",
+    "requestedDate": "2027-03-14 14:30",
+    "read": false,
+    "_id": "9ba4bb28ea4cd3046eff895a",
+    "createdAt": "2026-12-14T09:55:16.595Z",
+    "updatedAt": "2026-12-14T09:55:16.595Z"
+  }
+]

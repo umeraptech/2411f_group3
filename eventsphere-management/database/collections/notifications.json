@@ -1,0 +1,35 @@
+[
+  {
+    "userId": "63371cdceb829720e82372cb",
+    "title": "New Exhibitor Application",
+    "message": "Helix BioSystems submitted an application for MedTech & Precision Biotech Summit.",
+    "category": "application",
+    "read": false,
+    "link": "/admin/exhibitors",
+    "_id": "0d4ec46c344b57d8efb0358e",
+    "createdAt": "2026-12-14T09:55:16.595Z",
+    "updatedAt": "2026-12-14T09:55:16.595Z"
+  },
+  {
+    "userId": "0af743fada031cd7222106b0",
+    "title": "Booth A-101 Confirmed",
+    "message": "Your booth assignment for Global Tech & AI Innovation Expo 2027 has been approved.",
+    "category": "booth",
+    "read": false,
+    "link": "/exhibitor/booths",
+    "_id": "f2c8ffc0f167b41316533000",
+    "createdAt": "2026-12-14T09:55:16.595Z",
+    "updatedAt": "2026-12-14T09:55:16.595Z"
+  },
+  {
+    "userId": "669920e7d5e35dcc15f2184f",
+    "title": "Expo Pass Confirmed",
+    "message": "Your registration ticket ES-2027-TECH-8491 is active for Global Tech & AI Innovation Expo 2027.",
+    "category": "registration",
+    "read": false,
+    "link": "/attendee/registrations",
+    "_id": "d75453cd8079d772948fbbda",
+    "createdAt": "2026-12-14T09:55:16.596Z",
+    "updatedAt": "2026-12-14T09:55:16.596Z"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "userId": "669920e7d5e35dcc15f2184f",
+    "userName": "Amina Patel",
+    "userRole": "attendee",
+    "expoId": "937444677df173539f27428d",
+    "subject": "Floor Plan Wayfinding Clarity",
+    "category": "feedback",
+    "rating": 5,
+    "message": "The interactive booth map and session bookmarking workflow make planning multi-day attendance effortless.",
+    "adminResponse": "Thank you Amina! We have also added exhibitor booth numbers directly to session cards.",
+    "status": "resolved",
+    "_id": "35a4f1db30c90a6ac86452b2",
+    "createdAt": "2026-12-14T09:55:16.596Z",
+    "updatedAt": "2026-12-14T09:55:16.596Z"
+  },
+  {
+    "userId": "9194b34557f855cbcec4d66d",
+    "userName": "David Chen",
+    "userRole": "exhibitor",
+    "expoId": "7e3bc614fbb812b74c91f798",
+    "subject": "Requesting High-Voltage Cable Spec Sheet",
+    "category": "support",
+    "rating": 4,
+    "message": "Please share the Messe Munchen Hall B 400V electrical distribution spec sheet for Island Booth B-101.",
+    "adminResponse": null,
+    "status": "open",
+    "_id": "27c574bec362b6ad2d0637c5",
+    "createdAt": "2026-12-14T09:55:16.596Z",
+    "updatedAt": "2026-12-14T09:55:16.596Z"
+  }
+]

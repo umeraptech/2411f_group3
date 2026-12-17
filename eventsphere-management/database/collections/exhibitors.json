@@ -1,0 +1,72 @@
+[
+  {
+    "userId": "0af743fada031cd7222106b0",
+    "companyName": "NovaGrid Robotics",
+    "companyEmail": "hello@novagrid.io",
+    "contactNumber": "+1 (408) 555-0182",
+    "companyAddress": "480 Innovation Way, San Jose, CA",
+    "industryCategory": "Robotics & AI",
+    "productsServices": [
+      "Autonomous Warehouse Cobots",
+      "Vision Telemetry SDK",
+      "Edge Fleet Orchestrator"
+    ],
+    "description": "Industrial robotics and computer-vision automation platforms built for high-throughput logistics centers.",
+    "logoUrl": "",
+    "documents": [
+      {
+        "name": "Safety_Compliance_ISO10218.pdf",
+        "url": ""
+      }
+    ],
+    "verified": true,
+    "_id": "74b2df12df056cd3b5ec80b6",
+    "createdAt": "2026-12-14T09:55:16.569Z",
+    "updatedAt": "2026-12-14T09:55:16.569Z"
+  },
+  {
+    "userId": "9194b34557f855cbcec4d66d",
+    "companyName": "Solis CleanTech AG",
+    "companyEmail": "partners@soliscleantech.eu",
+    "contactNumber": "+49 89 5550 2910",
+    "companyAddress": "Arnulfstrasse 126, Munich, Germany",
+    "industryCategory": "Clean Energy",
+    "productsServices": [
+      "Grid-Scale Sodium Storage",
+      "Commercial Microgrid Inverter",
+      "EV Fleet Smart Charger"
+    ],
+    "description": "European clean-energy engineering firm delivering modular microgrids and commercial EV charging hardware.",
+    "logoUrl": "",
+    "documents": [
+      {
+        "name": "CE_Grid_Certification.pdf",
+        "url": ""
+      }
+    ],
+    "verified": true,
+    "_id": "fc5d7256ad34df1162ccb445",
+    "createdAt": "2026-12-14T09:55:16.569Z",
+    "updatedAt": "2026-12-14T09:55:16.569Z"
+  },
+  {
+    "userId": "4127944e6cab739f8d8a18fa",
+    "companyName": "Helix BioSystems",
+    "companyEmail": "contact@helixbio.com",
+    "contactNumber": "+1 (617) 555-0195",
+    "companyAddress": "210 Kendall Square, Cambridge, MA",
+    "industryCategory": "MedTech & Biotech",
+    "productsServices": [
+      "Benchtop PCR Analyzer",
+      "Automated Liquid Handling",
+      "Diagnostic Assay Suite"
+    ],
+    "description": "Precision clinical instrumentation and rapid diagnostic microfluidic cartridges for hospital laboratories.",
+    "logoUrl": "",
+    "documents": [],
+    "verified": false,
+    "_id": "bc06a1debc330e57b5f2d6e0",
+    "createdAt": "2026-12-14T09:55:16.569Z",
+    "updatedAt": "2026-12-14T09:55:16.569Z"
+  }
+]

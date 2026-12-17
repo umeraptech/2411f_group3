@@ -1,0 +1,62 @@
+[
+  {
+    "expoId": "937444677df173539f27428d",
+    "exhibitorId": "74b2df12df056cd3b5ec80b6",
+    "userId": "0af743fada031cd7222106b0",
+    "companyName": "NovaGrid Robotics",
+    "preferredBoothId": "07fc16284b0236b6f717dbf5",
+    "productsShowcase": "Live Autonomous Cobot Pick-and-Place Cell",
+    "notes": "Requires 3-phase 20A power drop.",
+    "status": "approved",
+    "reviewedBy": "63371cdceb829720e82372cb",
+    "reviewNotes": "Approved for Pavilion A-101.",
+    "_id": "c8d1a8e01cce3401dddb6bfc",
+    "createdAt": "2026-12-14T09:55:16.591Z",
+    "updatedAt": "2026-12-14T09:55:16.591Z"
+  },
+  {
+    "expoId": "7e3bc614fbb812b74c91f798",
+    "exhibitorId": "fc5d7256ad34df1162ccb445",
+    "userId": "9194b34557f855cbcec4d66d",
+    "companyName": "Solis CleanTech AG",
+    "preferredBoothId": "00f6386ae5c7eaf44a30d4a2",
+    "productsShowcase": "Modular Microgrid Inverter Stack",
+    "notes": "Corner visibility requested near main entrance.",
+    "status": "approved",
+    "reviewedBy": "8ff085229e1b019b61a6c8a0",
+    "reviewNotes": "Assigned Island Booth B-101.",
+    "_id": "16da4d25473e34b4b391de8d",
+    "createdAt": "2026-12-14T09:55:16.591Z",
+    "updatedAt": "2026-12-14T09:55:16.591Z"
+  },
+  {
+    "expoId": "05b5a002ee598a380f9c699b",
+    "exhibitorId": "bc06a1debc330e57b5f2d6e0",
+    "userId": "4127944e6cab739f8d8a18fa",
+    "companyName": "Helix BioSystems",
+    "preferredBoothId": null,
+    "productsShowcase": "Next-Gen Benchtop PCR Diagnostic Suite",
+    "notes": "Requesting laboratory demo counter.",
+    "status": "pending",
+    "reviewedBy": null,
+    "reviewNotes": null,
+    "_id": "0af34b60bf0ed2ad51471b69",
+    "createdAt": "2026-12-14T09:55:16.591Z",
+    "updatedAt": "2026-12-14T09:55:16.591Z"
+  },
+  {
+    "expoId": "7e3bc614fbb812b74c91f798",
+    "exhibitorId": "74b2df12df056cd3b5ec80b6",
+    "userId": "0af743fada031cd7222106b0",
+    "companyName": "NovaGrid Robotics",
+    "preferredBoothId": "650c8b7d029bbfbf43822d77",
+    "productsShowcase": "Solar Farm Inspection Drone & Cobot Dock",
+    "notes": "Pending electrical inspection clearance.",
+    "status": "pending",
+    "reviewedBy": null,
+    "reviewNotes": null,
+    "_id": "e9fc69ee19728e66df7c7be6",
+    "createdAt": "2026-12-14T09:55:16.592Z",
+    "updatedAt": "2026-12-14T09:55:16.592Z"
+  }
+]

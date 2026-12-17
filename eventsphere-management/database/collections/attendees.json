@@ -1,0 +1,18 @@
+[
+  {
+    "userId": "669920e7d5e35dcc15f2184f",
+    "fullName": "Amina Patel",
+    "email": "attendee@eventsphere.com",
+    "phone": "+1 (312) 555-0167",
+    "companyName": "Vertex Systems",
+    "jobTitle": "Principal Systems Architect",
+    "interests": [
+      "Robotics & AI",
+      "Clean Energy",
+      "Enterprise Architecture"
+    ],
+    "_id": "d39a0a54f28703560eaeb1d7",
+    "createdAt": "2026-12-14T09:55:16.569Z",
+    "updatedAt": "2026-12-14T09:55:16.569Z"
+  }
+]

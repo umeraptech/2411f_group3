@@ -1,0 +1,26 @@
+[
+  {
+    "expoId": "937444677df173539f27428d",
+    "userId": "669920e7d5e35dcc15f2184f",
+    "attendeeId": "d39a0a54f28703560eaeb1d7",
+    "sessionId": null,
+    "registrationType": "expo",
+    "ticketCode": "ES-2027-TECH-8491",
+    "status": "confirmed",
+    "_id": "7a8324095b460ca18cc50bf8",
+    "createdAt": "2026-12-14T09:55:16.593Z",
+    "updatedAt": "2026-12-14T09:55:16.593Z"
+  },
+  {
+    "expoId": "937444677df173539f27428d",
+    "userId": "669920e7d5e35dcc15f2184f",
+    "attendeeId": "d39a0a54f28703560eaeb1d7",
+    "sessionId": "31f728a4c16d4ee254ca5d2c",
+    "registrationType": "workshop",
+    "ticketCode": "ES-WS-2027-3104",
+    "status": "confirmed",
+    "_id": "1199a21c0efd91702672c601",
+    "createdAt": "2026-12-14T09:55:16.594Z",
+    "updatedAt": "2026-12-14T09:55:16.594Z"
+  }
+]
